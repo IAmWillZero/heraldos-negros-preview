@@ -1,0 +1,1165 @@
+{
+ "integrantes": [
+  {
+   "nombre": "Williams",
+   "partes": [
+    {
+     "id": "A1",
+     "bloque": "Análisis",
+     "tema": "Introducción: los heraldos y la pregunta",
+     "desde": 6.5,
+     "hasta": 36.13,
+     "lineas": [
+      {
+       "texto": "Hola, somos el equipo 6. Vamos a hablar de “Los heraldos negros”, un poema de César Vallejo, poeta peruano.",
+       "pausa": "pausa corta (1 s)"
+      },
+      {
+       "texto": "El poema habla de golpes de la vida tan fuertes que nadie los puede explicar."
+      },
+      {
+       "texto": "Vallejo los llama “heraldos negros”. Un heraldo es un mensajero; o sea, cada golpe es como un aviso “que nos manda la Muerte”.",
+       "pausa": "pausa (1,5 s)"
+      },
+      {
+       "texto": "Por eso nos preguntamos: ¿qué propósito le da Vallejo al dolor?"
+      }
+     ],
+     "indicaciones": {
+      "Entonación": [
+       "Tono tranquilo, como si se lo contaras a un amigo que no conoce el poema.",
+       "Remarca con calma «heraldos negros» y explica «mensajero» sin apuro.",
+       "La pregunta final, más lenta; luego 1 s de silencio mirando a la cámara.",
+       "No leas: aprende las cuatro ideas en orden (equipo y poema → golpes → heraldos → pregunta)."
+      ],
+      "Encuadre": [
+       "Plano medio (de la cintura para arriba), mirando a la cámara.",
+       "Colócate un poco a la izquierda del encuadre: a la derecha entrarán la foto de Vallejo y las ilustraciones."
+      ],
+      "Imagen": [
+       "Ventana que se abre sobre «libro» con la foto de Vallejo (Córdoba, 1929); en «heraldos negros», inserto de 2 s de «heraldos»; la pregunta aparece palabra por palabra."
+      ],
+      "Sonido": [
+       "Voz. Ambiente grave muy bajo; un golpe muy suave al decir «golpes»."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "Brizz",
+   "partes": [
+    {
+     "id": "A2",
+     "bloque": "Análisis",
+     "tema": "Argumento 1: el dolor y la pérdida de la fe",
+     "desde": 38.63,
+     "hasta": 68.8,
+     "lineas": [
+      {
+       "texto": "Desde el primer verso, la voz del poema dice: “Yo no sé”. No entiende por qué sufre.",
+       "pausa": "pausa corta (1 s)"
+      },
+      {
+       "texto": "Muchas veces se dice que sufrir nos purifica y nos acerca a Dios. Pero el poema dice lo contrario.",
+       "pausa": "pausa corta (1 s)"
+      },
+      {
+       "texto": "Habla de “las caídas hondas de los Cristos del alma”."
+      },
+      {
+       "texto": "Son caídas, como las de Cristo, pero aquí nadie se levanta: el dolor no fortalece la fe, la derrumba."
+      }
+     ],
+     "indicaciones": {
+      "Entonación": [
+       "Empieza neutral y marca el contraste en «Pero el poema dice lo contrario».",
+       "La cita, más lenta.",
+       "Termina firme en «la derrumba»."
+      ],
+      "Encuadre": [
+       "Plano medio corto (pecho y cabeza), mirando a la cámara.",
+       "Centrado: la ilustración aparecerá por detrás con una máscara."
+      ],
+      "Imagen": [
+       "«fe»: la cruz cae en cámara lenta mientras la cita se escribe en Bodoni itálica. El integrante aparece en una franja vertical que se ensancha."
+      ],
+      "Sonido": [
+       "Voz. Al decir «la derrumba», un golpe sordo y grave."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "Ebelin",
+   "partes": [
+    {
+     "id": "A3",
+     "bloque": "Análisis",
+     "tema": "Argumento 2: el sufrimiento y la culpa",
+     "desde": 68.8,
+     "hasta": 93.4,
+     "lineas": [
+      {
+       "texto": "Entonces, si el dolor no tiene una razón, ¿qué hace el hombre? La busca en sí mismo.",
+       "pausa": "pausa corta (1 s)"
+      },
+      {
+       "texto": "Al final del poema, todo lo vivido “se empoza, como charco de culpa, en la mirada”."
+      },
+      {
+       "texto": "Es decir, la persona que sufre empieza a pensar que se lo merece, que el golpe es un castigo por algo que hizo."
+      }
+     ],
+     "indicaciones": {
+      "Entonación": [
+       "Haz la pregunta de verdad, con una pausa antes de responderla.",
+       "La cita, lenta y en voz más baja.",
+       "La última frase, como quien entiende algo triste."
+      ],
+      "Encuadre": [
+       "Plano medio, mirando a la cámara.",
+       "Un poco a la izquierda del encuadre."
+      ],
+      "Imagen": [
+       "«culpa»: la gota cae del ojo y abre anillos en el charco; la cámara virtual baja del ojo al charco. Cita en tipografía cinética."
+      ],
+      "Sonido": [
+       "Voz. Una gota grave cuando cae la gota."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "Estefany",
+   "partes": [
+    {
+     "id": "A4",
+     "bloque": "Análisis",
+     "tema": "Conclusión: la compasión",
+     "desde": 93.4,
+     "hasta": 113.54,
+     "lineas": [
+      {
+       "texto": "Por eso pensamos que, para Vallejo, el dolor no tiene un para qué."
+      },
+      {
+       "texto": "Pero el poeta no culpa a quien sufre: lo mira con compasión y dice “Pobre... pobre!”.",
+       "pausa": "pausa (1,5 s)"
+      },
+      {
+       "texto": "Esa es nuestra idea central: pobre, pero no culpable."
+      }
+     ],
+     "indicaciones": {
+      "Entonación": [
+       "Voz cálida y más suave que en las partes anteriores.",
+       "En «Pobre... pobre!», pausa real en los puntos suspensivos.",
+       "Termina mirando a la cámara 2 s, en silencio."
+      ],
+      "Encuadre": [
+       "Plano medio corto, centrado.",
+       "Es el único fondo rojo del análisis: anuncia el tono del final."
+      ],
+      "Imagen": [
+       "«compasion»: las dos figuras se acercan en parallax sobre el disco rojo. Texto final: «Pobre, pero no culpable»."
+      ],
+      "Sonido": [
+       "Voz. Al terminar, 2 s de silencio."
+      ]
+     }
+    },
+    {
+     "id": "D4",
+     "bloque": "Declamación",
+     "tema": "Estrofa 4 · giro hacia la compasión",
+     "desde": 164.47,
+     "hasta": 182.8,
+     "lineas": [
+      {
+       "accion": "golpe seco y 1 s de silencio"
+      },
+      {
+       "texto": "Y el hombre...",
+       "pausa": "1,5 s"
+      },
+      {
+       "texto": "Pobre...",
+       "pausa": "1,5 s, voz más suave"
+      },
+      {
+       "texto": "pobre! Vuelve los ojos, como"
+      },
+      {
+       "texto": "cuando por sobre el hombro nos llama una palmada;",
+       "accion": "gira la cabeza hacia atrás, por encima del hombro"
+      },
+      {
+       "texto": "vuelve los ojos locos, y todo lo vivido"
+      },
+      {
+       "texto": "se empoza, como charco de culpa, en la mirada.",
+       "pausa": "3 s"
+      }
+     ],
+     "indicaciones": {
+      "Entonación": [
+       "Es la estrofa más suave: compasión, no rabia.",
+       "En «Pobre... pobre!», la voz casi se quiebra; no la fuerces.",
+       "El giro de cabeza es lento y se mantiene 1 s."
+      ],
+      "Encuadre": [
+       "Plano medio (de la cintura para arriba) para que el giro se vea completo.",
+       "Centrado."
+      ],
+      "Imagen": [
+       "Sin ilustración durante el giro: el gesto es la imagen. En el último verso, «culpa» se funde muy tenue detrás."
+      ],
+      "Sonido": [
+       "Voz y golpe. Después, 3 s de silencio."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "Katherine",
+   "partes": [
+    {
+     "id": "D1",
+     "bloque": "Declamación",
+     "tema": "Estrofa 1",
+     "desde": 116.03,
+     "hasta": 131.57000000000002,
+     "lineas": [
+      {
+       "accion": "golpe seco y 1 s de silencio"
+      },
+      {
+       "texto": "Hay golpes en la vida, tan fuertes...",
+       "pausa": "1,5 s"
+      },
+      {
+       "texto": "Yo no sé!",
+       "pausa": "1 s"
+      },
+      {
+       "texto": "Golpes como del odio de Dios; como si ante ellos,"
+      },
+      {
+       "texto": "la resaca de todo lo sufrido"
+      },
+      {
+       "texto": "se empozara en el alma...",
+       "pausa": "1,5 s"
+      },
+      {
+       "texto": "Yo no sé!",
+       "pausa": "2 s"
+      }
+     ],
+     "indicaciones": {
+      "Entonación": [
+       "Voz seria y lenta.",
+       "Los puntos suspensivos son pausas reales: cuenta «uno, dos» en silencio.",
+       "No grites: la fuerza está en la lentitud."
+      ],
+      "Encuadre": [
+       "Plano medio corto, luz lateral baja, fondo negro.",
+       "Mirada a la cámara en el primer verso; baja la mirada en «Yo no sé!»."
+      ],
+      "Imagen": [
+       "Solo el rostro y el subtítulo durante los versos; entre versos, planos breves de «golpe» con la grieta animada."
+      ],
+      "Sonido": [
+       "Voz y golpes. Sin música."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "Marcelo",
+   "partes": [
+    {
+     "id": "D2",
+     "bloque": "Declamación",
+     "tema": "Estrofa 2",
+     "desde": 131.57,
+     "hasta": 149.10000000000002,
+     "lineas": [
+      {
+       "accion": "golpe seco y 1 s de silencio"
+      },
+      {
+       "texto": "Son pocos; pero son...",
+       "pausa": "1,5 s"
+      },
+      {
+       "texto": "Abren zanjas oscuras"
+      },
+      {
+       "texto": "en el rostro más fiero y en el lomo más fuerte."
+      },
+      {
+       "texto": "Serán talvez los potros de bárbaros atilas;"
+      },
+      {
+       "texto": "o los heraldos negros que nos manda la Muerte.",
+       "pausa": "2 s"
+      }
+     ],
+     "indicaciones": {
+      "Entonación": [
+       "Voz grave y lenta.",
+       "«Son pocos; pero son...» como quien no quiere aceptarlo.",
+       "Baja la voz en «que nos manda la Muerte»."
+      ],
+      "Encuadre": [
+       "Plano medio corto, luz lateral baja.",
+       "Colócate a la derecha del encuadre."
+      ],
+      "Imagen": [
+       "«zanjas» a la izquierda; los surcos se abren con una máscara al ritmo de los versos. En «heraldos negros», 1 s de «heraldos»."
+      ],
+      "Sonido": [
+       "Voz y golpe. Sin música."
+      ]
+     }
+    },
+    {
+     "id": "D5",
+     "bloque": "Declamación",
+     "tema": "Verso final (una sola voz)",
+     "desde": 182.8,
+     "hasta": 193.97,
+     "lineas": [
+      {
+       "accion": "golpe seco y 1 s de silencio"
+      },
+      {
+       "texto": "Hay golpes en la vida, tan fuertes... ¡Yo no sé!",
+       "pausa": "pausa natural de 1,5 s antes de «¡Yo no sé!»"
+      }
+     ],
+     "indicaciones": {
+      "Entonación": [
+       "Lento y continuo, en una sola toma: «Hay golpes en la vida, tan fuertes...», pausa poética natural (unos 1,5 s) y «¡Yo no sé!», sin cortar.",
+       "Después de «¡Yo no sé!», quédate quieto y en silencio 3 s."
+      ],
+      "Encuadre": [
+       "Marcelo lo graba solo, en plano medio corto y mirando a la cámara, en una sola toma continua."
+      ],
+      "Imagen": [
+       "Plano medio de Marcelo, con ilustraciones de apoyo; fundido lento a negro después de «¡Yo no sé!» y créditos."
+      ],
+      "Sonido": [
+       "Una sola voz (Marcelo) y golpe. Luego, silencio."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "nombre": "Yadhir",
+   "partes": [
+    {
+     "id": "D3",
+     "bloque": "Declamación",
+     "tema": "Estrofa 3",
+     "desde": 149.1,
+     "hasta": 164.47,
+     "lineas": [
+      {
+       "accion": "golpe seco y 1 s de silencio"
+      },
+      {
+       "texto": "Son las caídas hondas de los Cristos del alma,"
+      },
+      {
+       "texto": "de alguna fe adorable que el Destino blasfema."
+      },
+      {
+       "texto": "Esos golpes sangrientos son las crepitaciones"
+      },
+      {
+       "texto": "de algún pan que en la puerta del horno se nos quema.",
+       "pausa": "2 s"
+      }
+     ],
+     "indicaciones": {
+      "Entonación": [
+       "Voz firme en los dos primeros versos.",
+       "Más lenta y amarga en el verso del pan."
+      ],
+      "Encuadre": [
+       "Plano medio corto, luz lateral baja.",
+       "Colócate a la izquierda del encuadre."
+      ],
+      "Imagen": [
+       "«fe» en sobreimpresión tenue; al nombrar el pan, corte a «pan» con las llamas animadas."
+      ],
+      "Sonido": [
+       "Voz y golpe. Crepitar muy bajo en el verso del pan."
+      ]
+     }
+    }
+   ]
+  }
+ ],
+ "duracion": 202.96666666666667,
+ "items": [
+  {
+   "t": 0,
+   "dur": 4,
+   "tipo": "intro",
+   "seccion": "intro",
+   "clip": "",
+   "quien": "",
+   "voz": "",
+   "texto": "intro",
+   "lamina": "",
+   "img": ""
+  },
+  {
+   "t": 4,
+   "dur": 2.5,
+   "tipo": "separador",
+   "seccion": "contexto",
+   "clip": "",
+   "quien": "",
+   "voz": "",
+   "texto": "— contexto —",
+   "lamina": "",
+   "img": ""
+  },
+  {
+   "t": 6.5,
+   "dur": 8.63,
+   "tipo": "linea",
+   "seccion": "contexto",
+   "clip": "A1",
+   "quien": "Williams",
+   "voz": "Williams",
+   "texto": "Hola, somos el equipo 6. Vamos a hablar de “Los heraldos negros”, un poema de César Vallejo, poeta peruano.",
+   "lamina": "A1-1 · mixta · luz",
+   "img": ""
+  },
+  {
+   "t": 15.13,
+   "dur": 4.77,
+   "tipo": "linea",
+   "seccion": "contexto",
+   "clip": "A1",
+   "quien": "Williams",
+   "voz": "Williams",
+   "texto": "El poema habla de golpes de la vida tan fuertes que nadie los puede explicar.",
+   "lamina": "A1-2 · completa · latido · ♪ impacto",
+   "img": ""
+  },
+  {
+   "t": 19.9,
+   "dur": 11.53,
+   "tipo": "linea",
+   "seccion": "contexto",
+   "clip": "A1",
+   "quien": "Williams",
+   "voz": "Williams",
+   "texto": "Vallejo los llama “heraldos negros”. Un heraldo es un mensajero; o sea, cada golpe es como un aviso “que nos manda la Muerte”.",
+   "lamina": "A1-3 · mixta · parallax · ♪ viento",
+   "img": ""
+  },
+  {
+   "t": 31.43,
+   "dur": 4.7,
+   "tipo": "linea",
+   "seccion": "contexto",
+   "clip": "A1",
+   "quien": "Williams",
+   "voz": "Williams",
+   "texto": "Por eso nos preguntamos: ¿qué propósito le da Vallejo al dolor?",
+   "lamina": "A1-4 · destacado · luz",
+   "img": ""
+  },
+  {
+   "t": 36.13,
+   "dur": 2.5,
+   "tipo": "separador",
+   "seccion": "analisis",
+   "clip": "",
+   "quien": "",
+   "voz": "",
+   "texto": "— analisis —",
+   "lamina": "",
+   "img": ""
+  },
+  {
+   "t": 38.63,
+   "dur": 7.67,
+   "tipo": "linea",
+   "seccion": "analisis",
+   "clip": "A2",
+   "quien": "Brizz",
+   "voz": "Brizz",
+   "texto": "Desde el primer verso, la voz del poema dice: “Yo no sé”. No entiende por qué sufre.",
+   "lamina": "A2-1 · mixta · luz",
+   "img": ""
+  },
+  {
+   "t": 46.3,
+   "dur": 7.73,
+   "tipo": "linea",
+   "seccion": "analisis",
+   "clip": "A2",
+   "quien": "Brizz",
+   "voz": "Brizz",
+   "texto": "Muchas veces se dice que sufrir nos purifica y nos acerca a Dios. Pero el poema dice lo contrario.",
+   "lamina": "A2-2 · completa · caida",
+   "img": ""
+  },
+  {
+   "t": 54.03,
+   "dur": 4.7,
+   "tipo": "linea",
+   "seccion": "analisis",
+   "clip": "A2",
+   "quien": "Brizz",
+   "voz": "Brizz",
+   "texto": "Habla de “las caídas hondas de los Cristos del alma”.",
+   "lamina": "A2-3 · detalle · caida",
+   "img": "img/ilustraciones/D3-1.jpg"
+  },
+  {
+   "t": 58.73,
+   "dur": 10.07,
+   "tipo": "linea",
+   "seccion": "analisis",
+   "clip": "A2",
+   "quien": "Brizz",
+   "voz": "Brizz",
+   "texto": "Son caídas, como las de Cristo, pero aquí nadie se levanta: el dolor no fortalece la fe, la derrumba.",
+   "lamina": "A2-4 · mixta · luz",
+   "img": "img/ilustraciones/D3-2.jpg"
+  },
+  {
+   "t": 68.8,
+   "dur": 8.63,
+   "tipo": "linea",
+   "seccion": "analisis",
+   "clip": "A3",
+   "quien": "Ebelin",
+   "voz": "Ebelin",
+   "texto": "Entonces, si el dolor no tiene una razón, ¿qué hace el hombre? La busca en sí mismo.",
+   "lamina": "A3-1 · completa · grieta",
+   "img": ""
+  },
+  {
+   "t": 77.43,
+   "dur": 7.1,
+   "tipo": "linea",
+   "seccion": "analisis",
+   "clip": "A3",
+   "quien": "Ebelin",
+   "voz": "Ebelin",
+   "texto": "Al final del poema, todo lo vivido “se empoza, como charco de culpa, en la mirada”.",
+   "lamina": "A3-2 · detalle · ondulacion · ♪ viento",
+   "img": ""
+  },
+  {
+   "t": 84.53,
+   "dur": 8.87,
+   "tipo": "linea",
+   "seccion": "analisis",
+   "clip": "A3",
+   "quien": "Ebelin",
+   "voz": "Ebelin",
+   "texto": "Es decir, la persona que sufre empieza a pensar que se lo merece, que el golpe es un castigo por algo que hizo.",
+   "lamina": "A3-3 · mixta · luz",
+   "img": "img/ilustraciones/D2-1.jpg"
+  },
+  {
+   "t": 93.4,
+   "dur": 5.73,
+   "tipo": "linea",
+   "seccion": "analisis",
+   "clip": "A4",
+   "quien": "Estefany",
+   "voz": "Estefany",
+   "texto": "Por eso pensamos que, para Vallejo, el dolor no tiene un para qué.",
+   "lamina": "A4-1 · mixta · luz",
+   "img": ""
+  },
+  {
+   "t": 99.13,
+   "dur": 9.53,
+   "tipo": "linea",
+   "seccion": "analisis",
+   "clip": "A4",
+   "quien": "Estefany",
+   "voz": "Estefany",
+   "texto": "Pero el poeta no culpa a quien sufre: lo mira con compasión y dice “Pobre... pobre!”.",
+   "lamina": "A4-2 · completa · luz",
+   "img": ""
+  },
+  {
+   "t": 108.67,
+   "dur": 4.87,
+   "tipo": "linea",
+   "seccion": "analisis",
+   "clip": "A4",
+   "quien": "Estefany",
+   "voz": "Estefany",
+   "texto": "Esa es nuestra idea central: pobre, pero no culpable.",
+   "lamina": "A4-3 · destacado · luz",
+   "img": ""
+  },
+  {
+   "t": 113.53,
+   "dur": 2.5,
+   "tipo": "separador",
+   "seccion": "declamacion",
+   "clip": "",
+   "quien": "",
+   "voz": "",
+   "texto": "— declamacion —",
+   "lamina": "",
+   "img": ""
+  },
+  {
+   "t": 116.03,
+   "dur": 4.03,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D1",
+   "quien": "Katherine",
+   "voz": "Katherine",
+   "texto": "Hay golpes en la vida, tan fuertes...",
+   "lamina": "D1-1 · completa · latido · ♪ impacto",
+   "img": ""
+  },
+  {
+   "t": 120.07,
+   "dur": 1.47,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D1",
+   "quien": "Katherine",
+   "voz": "Katherine",
+   "texto": "Yo no sé!",
+   "lamina": "D1-2 · cerca",
+   "img": ""
+  },
+  {
+   "t": 121.53,
+   "dur": 3.8,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D1",
+   "quien": "Katherine",
+   "voz": "Katherine",
+   "texto": "Golpes como del odio de Dios; como si ante ellos,",
+   "lamina": "D1-3 · completa · latido · ♪ impacto",
+   "img": "img/ilustraciones/D3-3.jpg"
+  },
+  {
+   "t": 125.33,
+   "dur": 1.87,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D1",
+   "quien": "Katherine",
+   "voz": "Katherine",
+   "texto": "la resaca de todo lo sufrido",
+   "lamina": "D1-4 · mixta · ondulacion · ♪ viento",
+   "img": ""
+  },
+  {
+   "t": 127.2,
+   "dur": 1.57,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D1",
+   "quien": "Katherine",
+   "voz": "Katherine",
+   "texto": "se empozara en el alma...",
+   "lamina": "D1-5 · detalle · ondulacion",
+   "img": ""
+  },
+  {
+   "t": 128.77,
+   "dur": 2.8,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D1",
+   "quien": "Katherine",
+   "voz": "Katherine",
+   "texto": "Yo no sé!",
+   "lamina": "D1-6 · cerca",
+   "img": ""
+  },
+  {
+   "t": 131.57,
+   "dur": 3.1,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D2",
+   "quien": "Marcelo",
+   "voz": "Marcelo",
+   "texto": "Son pocos; pero son...",
+   "lamina": "D2-1 · mixta · luz",
+   "img": "img/ilustraciones/D2-1.jpg"
+  },
+  {
+   "t": 134.67,
+   "dur": 2.87,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D2",
+   "quien": "Marcelo",
+   "voz": "Marcelo",
+   "texto": "Abren zanjas oscuras",
+   "lamina": "D2-2 · detalle · grieta · ♪ impacto",
+   "img": "img/ilustraciones/D2-1.jpg"
+  },
+  {
+   "t": 137.53,
+   "dur": 3.6,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D2",
+   "quien": "Marcelo",
+   "voz": "Marcelo",
+   "texto": "en el rostro más fiero y en el lomo más fuerte.",
+   "lamina": "D2-3 · cerca",
+   "img": "img/ilustraciones/D2-1.jpg"
+  },
+  {
+   "t": 141.13,
+   "dur": 3.17,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D2",
+   "quien": "Marcelo",
+   "voz": "Marcelo",
+   "texto": "Serán talvez los potros de bárbaros atilas;",
+   "lamina": "D2-4 · completa · galope · ♪ galope",
+   "img": "img/ilustraciones/D2-4.jpg"
+  },
+  {
+   "t": 144.3,
+   "dur": 4.8,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D2",
+   "quien": "Marcelo",
+   "voz": "Marcelo",
+   "texto": "o los heraldos negros que nos manda la Muerte.",
+   "lamina": "D2-5 · completa · parallax · ♪ viento",
+   "img": "img/ilustraciones/D2-5.jpg"
+  },
+  {
+   "t": 149.1,
+   "dur": 4.63,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D3",
+   "quien": "Yadhir",
+   "voz": "Yadhir",
+   "texto": "Son las caídas hondas de los Cristos del alma,",
+   "lamina": "D3-1 · detalle · caida",
+   "img": "img/ilustraciones/D3-1.jpg"
+  },
+  {
+   "t": 153.73,
+   "dur": 3.03,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D3",
+   "quien": "Yadhir",
+   "voz": "Yadhir",
+   "texto": "de alguna fe adorable que el Destino blasfema.",
+   "lamina": "D3-2 · destacado · luz",
+   "img": "img/ilustraciones/D3-2.jpg"
+  },
+  {
+   "t": 156.77,
+   "dur": 2.93,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D3",
+   "quien": "Yadhir",
+   "voz": "Yadhir",
+   "texto": "Esos golpes sangrientos son las crepitaciones",
+   "lamina": "D3-3 · completa · latido · ♪ impacto",
+   "img": "img/ilustraciones/D3-3.jpg"
+  },
+  {
+   "t": 159.7,
+   "dur": 4.77,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D3",
+   "quien": "Yadhir",
+   "voz": "Yadhir",
+   "texto": "de algún pan que en la puerta del horno se nos quema.",
+   "lamina": "D3-4 · completa · brasas · ♪ fuego",
+   "img": "img/ilustraciones/D3-4.jpg"
+  },
+  {
+   "t": 164.47,
+   "dur": 2.97,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D4",
+   "quien": "Estefany",
+   "voz": "Estefany",
+   "texto": "Y el hombre...",
+   "lamina": "D4-1 · mixta · luz",
+   "img": ""
+  },
+  {
+   "t": 167.43,
+   "dur": 1.17,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D4",
+   "quien": "Estefany",
+   "voz": "Estefany",
+   "texto": "Pobre...",
+   "lamina": "D4-2 · cerca",
+   "img": ""
+  },
+  {
+   "t": 168.6,
+   "dur": 2.3,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D4",
+   "quien": "Estefany",
+   "voz": "Estefany",
+   "texto": "pobre! Vuelve los ojos, como",
+   "lamina": "D4-3 · detalle · luz",
+   "img": "img/ilustraciones/D3-2.jpg"
+  },
+  {
+   "t": 170.9,
+   "dur": 2.87,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D4",
+   "quien": "Estefany",
+   "voz": "Estefany",
+   "texto": "cuando por sobre el hombro nos llama una palmada;",
+   "lamina": "D4-4 · mixta · luz · ♪ palmada",
+   "img": ""
+  },
+  {
+   "t": 173.77,
+   "dur": 3.67,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D4",
+   "quien": "Estefany",
+   "voz": "Estefany",
+   "texto": "vuelve los ojos locos, y todo lo vivido",
+   "lamina": "D4-5 · completa · ondulacion",
+   "img": ""
+  },
+  {
+   "t": 177.43,
+   "dur": 5.37,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D4",
+   "quien": "Estefany",
+   "voz": "Estefany",
+   "texto": "se empoza, como charco de culpa, en la mirada.",
+   "lamina": "D4-6 · destacado · ondulacion",
+   "img": ""
+  },
+  {
+   "t": 182.8,
+   "dur": 11.17,
+   "tipo": "linea",
+   "seccion": "declamacion",
+   "clip": "D5",
+   "quien": "Marcelo",
+   "voz": "Marcelo",
+   "texto": "Hay golpes en la vida, tan fuertes... ¡Yo no sé!",
+   "lamina": "D5-1 · completa · luz · ♪ impacto",
+   "img": "img/ilustraciones/D2-1.jpg"
+  },
+  {
+   "t": 193.97,
+   "dur": 7,
+   "tipo": "creditos",
+   "seccion": "declamacion",
+   "clip": "",
+   "quien": "",
+   "voz": "",
+   "texto": "creditos",
+   "lamina": "",
+   "img": ""
+  },
+  {
+   "t": 200.97,
+   "dur": 2,
+   "tipo": "negro",
+   "seccion": "declamacion",
+   "clip": "",
+   "quien": "",
+   "voz": "",
+   "texto": "negro",
+   "lamina": "",
+   "img": ""
+  }
+ ],
+ "personajes": [
+  {
+   "nombre": "Williams",
+   "segmentos": "A1",
+   "poses": [
+    {
+     "src": "img/personajes/P1_williams_0.png",
+     "etiqueta": "neutral"
+    },
+    {
+     "src": "img/personajes/P1_williams_1.png",
+     "etiqueta": "expresiva"
+    },
+    {
+     "src": "img/personajes/P1_williams_2.png",
+     "etiqueta": "reflexiva"
+    }
+   ],
+   "voz": "Voz provisional generada por computadora (simulación)",
+   "ref": "audio/williams.wav"
+  },
+  {
+   "nombre": "Yadhir",
+   "segmentos": "D3",
+   "poses": [
+    {
+     "src": "img/personajes/P7_yadhir_0.png",
+     "etiqueta": "neutral"
+    },
+    {
+     "src": "img/personajes/P7_yadhir_1.png",
+     "etiqueta": "expresiva"
+    },
+    {
+     "src": "img/personajes/P7_yadhir_2.png",
+     "etiqueta": "reflexiva"
+    }
+   ],
+   "voz": "Voz provisional generada por computadora (simulación)",
+   "ref": "audio/yadhir.wav"
+  },
+  {
+   "nombre": "Ebelin",
+   "segmentos": "A3",
+   "poses": [
+    {
+     "src": "img/personajes/P3_ebelin_0.png",
+     "etiqueta": "neutral"
+    },
+    {
+     "src": "img/personajes/P3_ebelin_1.png",
+     "etiqueta": "expresiva"
+    },
+    {
+     "src": "img/personajes/P3_ebelin_2.png",
+     "etiqueta": "reflexiva"
+    }
+   ],
+   "voz": "Voz provisional generada por computadora (simulación)",
+   "ref": "audio/ebelin.wav"
+  },
+  {
+   "nombre": "Marcelo",
+   "segmentos": "D2, D5",
+   "poses": [
+    {
+     "src": "img/personajes/P6_marcelo_0.png",
+     "etiqueta": "neutral"
+    },
+    {
+     "src": "img/personajes/P6_marcelo_1.png",
+     "etiqueta": "expresiva"
+    },
+    {
+     "src": "img/personajes/P6_marcelo_2.png",
+     "etiqueta": "reflexiva"
+    }
+   ],
+   "voz": "Voz provisional generada por computadora (simulación)",
+   "ref": "audio/marcelo.wav"
+  },
+  {
+   "nombre": "Katherine",
+   "segmentos": "D1",
+   "poses": [
+    {
+     "src": "img/personajes/P5_katherine_0.png",
+     "etiqueta": "neutral"
+    },
+    {
+     "src": "img/personajes/P5_katherine_1.png",
+     "etiqueta": "expresiva"
+    },
+    {
+     "src": "img/personajes/P5_katherine_2.png",
+     "etiqueta": "reflexiva"
+    }
+   ],
+   "voz": "Voz provisional generada por computadora (simulación)",
+   "ref": "audio/katherine.wav"
+  },
+  {
+   "nombre": "Estefany",
+   "segmentos": "A4, D4",
+   "poses": [
+    {
+     "src": "img/personajes/P4_estefany_0.png",
+     "etiqueta": "neutral"
+    },
+    {
+     "src": "img/personajes/P4_estefany_1.png",
+     "etiqueta": "expresiva"
+    },
+    {
+     "src": "img/personajes/P4_estefany_2.png",
+     "etiqueta": "reflexiva"
+    }
+   ],
+   "voz": "Voz provisional generada por computadora (simulación)",
+   "ref": "audio/estefany.wav"
+  },
+  {
+   "nombre": "Brizz",
+   "segmentos": "A2",
+   "poses": [
+    {
+     "src": "img/personajes/P2_brizz_0.png",
+     "etiqueta": "neutral"
+    },
+    {
+     "src": "img/personajes/P2_brizz_1.png",
+     "etiqueta": "expresiva"
+    },
+    {
+     "src": "img/personajes/P2_brizz_2.png",
+     "etiqueta": "reflexiva"
+    }
+   ],
+   "voz": "Voz provisional generada por computadora (simulación)",
+   "ref": "audio/brizz.wav"
+  }
+ ],
+ "criterios": [
+  [
+   "Mayor variedad de imágenes",
+   "37 láminas; 7 ilustraciones nuevas + motivos V5 + foto histórica; 20 pendientes con prompts",
+   "parcial"
+  ],
+  [
+   "Mayor variedad de efectos",
+   "grieta, galope, latido, caída, brasas, ondulación, parallax, destellos, iris",
+   "cumple"
+  ],
+  [
+   "Declamación expresiva",
+   "voces sintéticas con pausas del guion; la expresividad real depende de las nuevas tomas",
+   "simulado"
+  ],
+  [
+   "Gestos, manos, sentimiento",
+   "3 poses por personaje elegidas por sentido + gesto según la intensidad de la voz",
+   "simulado"
+  ],
+  [
+   "Elementos visuales que refuercen los versos",
+   "una lámina por verso con efecto y sonido propios",
+   "cumple"
+  ],
+  [
+   "Grabación de la integrante en lugar de audio aislado",
+   "Katherine tiene personaje y voz propios; su grabación real sigue pendiente",
+   "pendiente"
+  ],
+  [
+   "Mejores transiciones",
+   "separadores por sección, revelado en iris, cambios de pose suaves",
+   "cumple"
+  ],
+  [
+   "Diferenciar contexto, análisis y declamación",
+   "I Contexto · II Análisis · III Declamación (cierra con el verso final de Marcelo), con acento propio",
+   "cumple"
+  ],
+  [
+   "Mayor riqueza sonora",
+   "música por sección + impacto, galope, viento, fuego, palmada, transición",
+   "cumple"
+  ],
+  [
+   "Menos tétrico y apagado",
+   "luz cálida, tonos por lámina (cálido, frío, sagrado, brasa), cierre cálido",
+   "cumple"
+  ]
+ ],
+ "ilustraciones": [
+  {
+   "src": "img/ilustraciones/D2-1.jpg",
+   "usos": [
+    "D2-1: Son pocos; pero son...",
+    "D2-2: Abren zanjas oscuras",
+    "D2-3: en el rostro más fiero y en el lomo más fuerte.",
+    "A3-3: piensa que se lo merece",
+    "D5-1: Hay golpes en la vida, tan fuertes... ¡Yo no sé!"
+   ]
+  },
+  {
+   "src": "img/ilustraciones/D2-4.jpg",
+   "usos": [
+    "D2-4: Serán talvez los potros de bárbaros atilas;"
+   ]
+  },
+  {
+   "src": "img/ilustraciones/D2-5.jpg",
+   "usos": [
+    "D2-5: o los heraldos negros que nos manda la Muerte."
+   ]
+  },
+  {
+   "src": "img/ilustraciones/D3-1.jpg",
+   "usos": [
+    "D3-1: Son las caídas hondas de los Cristos del alma,",
+    "A2-3: las caídas hondas de los Cristos del alma"
+   ]
+  },
+  {
+   "src": "img/ilustraciones/D3-2.jpg",
+   "usos": [
+    "D3-2: de alguna fe adorable que el Destino blasfema.",
+    "A2-4: aquí nadie se levanta",
+    "D4-3: pobre! Vuelve los ojos, como"
+   ]
+  },
+  {
+   "src": "img/ilustraciones/D3-3.jpg",
+   "usos": [
+    "D3-3: Esos golpes sangrientos son las crepitaciones",
+    "D1-3: Golpes como del odio de Dios…"
+   ]
+  },
+  {
+   "src": "img/ilustraciones/D3-4.jpg",
+   "usos": [
+    "D3-4: de algún pan que en la puerta del horno se nos quema."
+   ]
+  }
+ ]
+}
